@@ -70,4 +70,54 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
+      <!-- mods/ -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+      <!-- mods/retaliation -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/retaliation</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+	      <!-- mods/retaliation/credits -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/retaliation/credits</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+      <!-- mods/enhanced -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/enhanced</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+	      <!-- mods/enhanced/credits -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/enhanced/credits</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+      <!-- mods/evolved -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/evolved</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+      <!-- mods/evolved/credits -->
+  <url>
+    <loc>https://felinegames.qzz.io/mods/evolved/credits</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
